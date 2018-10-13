@@ -15,7 +15,7 @@
 * **Вспомогательные системы**
   * UStoryKeyManager
   * UStoryTriggerManager
-  * AStrotyVolume
+  * [AStrotyVolume](https://github.com/mrkriv/QaDS/wiki/AStrotyVolume)
 
 ***
 
